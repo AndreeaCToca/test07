@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "id": "e68ac79c-b522-4a7c-908b-716b5cef419b",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "2.0.0"
+  },
+  "content": {
+    "uuid": "e68ac79c-b522-4a7c-908b-716b5cef419b",
+    "description": "",
+    "datastoreType": "Internal",
+    "workspaceId": "3b31847e-c15b-4091-b744-d2abc7d9b67b",
+    "resourceId": "e68ac79c-b522-4a7c-908b-716b5cef419b",
+    "name": "data07"
+  }
+}
